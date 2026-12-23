@@ -12,6 +12,8 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "outDir": "./dist",
+    "rootDir": "./src",
+    "types": ["web-bluetooth"],
     "declaration": true,
     "declarationMap": true,
 
